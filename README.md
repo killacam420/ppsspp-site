@@ -19,7 +19,7 @@ Thus, we also keep a record of the current login state in localstorage. Could al
 but localstorage was just easier.
 
 We load the authentication data from localstorage on every page load, and apply visibility accordingly. All this
-is managed from /static/script/account.js.
+is managed from /static/script/.js.
 
 ## Local testing instructions
 
@@ -32,7 +32,7 @@ Local testing:
 - `cargo run`
 - Go to `localhost:3000` in a browser.
 
-That will launch the site on localhost:3000. A proxy is launched pointing `/api` at our dev backend (which
+That will launch the site on localhost:3000. A proxy is launched pointing `/api` at our devaccount backend (which
 isn't always running).
 
 To see options, `cargo run -- --help`.
